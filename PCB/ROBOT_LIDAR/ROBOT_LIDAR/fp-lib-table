@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "DoAn_Footprint") (type "KiCad") (uri "${KIPRJMOD}/footprint/DoAn_Footprint.pretty") (options "") (descr ""))
+)
