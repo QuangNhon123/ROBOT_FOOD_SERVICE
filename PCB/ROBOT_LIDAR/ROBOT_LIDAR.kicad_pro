@@ -661,7 +661,7 @@
         "uuid": "1f9bb7c3-3fd3-47a1-9254-93b19149f9fc"
       }
     ],
-    "used_designators": "VL53L1X1,U1,STM32F103C8T1,XL4015_BUCK1,BMI1,LIPO_3S1,HC\\-SR1-3,LN1,#PWR1-23,J1-5,R1-8",
+    "used_designators": "U1,VL53L1X1,STM32F103C8T1,BMI1,XL4015_BUCK1,LIPO_3S1,HC\\-SR1-3,LN1,#PWR1-57,J1-5,#FLG1-3,R1-27,SW1,F1,Q1,C1-19,D1-2",
     "variants": []
   },
   "sheets": [
