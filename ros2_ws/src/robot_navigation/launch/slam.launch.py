@@ -6,8 +6,8 @@ from launch.substitutions import LaunchConfiguration
 from launch_ros.actions import Node
 
 def generate_launch_description():
-    pkg_share = get_package_share_directory('robot_description')
-    slam_params_file = os.path.join(pkg_share, 'config', 'mapper_params_online_async.yaml')
+    nav_share = get_package_share_directory('robot_navigation')
+    slam_params_file = os.path.join(nav_share, 'config', 'mapper_params_online_async.yaml')
 
     # Khai báo biến use_sim_time nhận từ ngoài truyền vào
     use_sim_time = LaunchConfiguration('use_sim_time')

@@ -9,20 +9,27 @@ from launch_ros.actions import Node
 
 
 def generate_launch_description():
-    pkg_share = get_package_share_directory('robot_description')
+    desc_share = get_package_share_directory('robot_description')
+    sim_share = get_package_share_directory('robot_gazebo')
     gazebo_share = get_package_share_directory('gazebo_ros')
 
+    models_path = os.path.join(sim_share, 'models')
+    existing_model_path = os.environ.get('GAZEBO_MODEL_PATH', '')
+    set_gazebo_model_path = SetEnvironmentVariable(
+        name='GAZEBO_MODEL_PATH',
+        value=f'{models_path}:{existing_model_path}' if existing_model_path else models_path
+    )
     world_file = os.path.join(
-        pkg_share, 'worlds', 'gazebo_world.world'
+        sim_share, 'worlds', 'gazebo_world.world'
     )
 
     rviz_config = os.path.join(
-        pkg_share, 'config', 'rviz2_config.rviz'
+        sim_share, 'config', 'rviz2_config.rviz'
     )
 
     rsp = IncludeLaunchDescription(
         PythonLaunchDescriptionSource(
-            os.path.join(pkg_share, 'launch', 'rsp.launch.py')
+            os.path.join(decs_share, 'launch', 'rsp.launch.py')
         ),
         launch_arguments={
             'use_sim_time': 'true'
@@ -63,6 +70,7 @@ def generate_launch_description():
     )
 
     return LaunchDescription([
+        set_gazebo_model_path,
         rsp,
         gazebo,
         spawn_entity,

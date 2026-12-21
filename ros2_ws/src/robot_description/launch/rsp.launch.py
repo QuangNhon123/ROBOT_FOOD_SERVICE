@@ -10,8 +10,8 @@ def generate_launch_description():
     use_sim_time = LaunchConfiguration('use_sim_time')
 
     # Đường dẫn tới file Xacro master
-    pkg_share = get_package_share_directory('robot_description')
-    xacro_file = os.path.join(pkg_share, 'urdf', 'robot_master.xacro')
+    decs_share = get_package_share_directory('robot_description')
+    xacro_file = os.path.join(decs_share, 'urdf', 'robot_master.xacro')
     
     # Biển dịch xacro sang urdf xml
     robot_description_config = xacro.process_file(xacro_file).toxml()

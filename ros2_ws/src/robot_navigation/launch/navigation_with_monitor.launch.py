@@ -271,7 +271,7 @@ def generate_launch_description():
     
      # Duong dan file cau hinh Collision Monitor
     collision_params = os.path.join(
-        get_package_share_directory('robot_description'),
+        get_package_share_directory('robot_navigation'),
         'config',
         'collision_monitor_params.yaml'
     )

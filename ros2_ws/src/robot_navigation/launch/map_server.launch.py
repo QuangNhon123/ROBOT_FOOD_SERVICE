@@ -5,9 +5,9 @@ from launch_ros.actions import Node
 
 def generate_launch_description():
 
-    pkg_share = get_package_share_directory('robot_description')
+    nav_share = get_package_share_directory('robot_navigation')
 
-    map_file = os.path.join(pkg_share,'map','map.yaml')
+    map_file = os.path.join(nav_share,'map','map.yaml')
 
     map_server = Node(
         package='nav2_map_server',
