@@ -3,7 +3,11 @@ import os
 
 from ament_index_python.packages import get_package_share_directory
 from launch import LaunchDescription
-from launch.actions import IncludeLaunchDescription, TimerAction
+from launch.actions import (
+    IncludeLaunchDescription,
+    TimerAction,
+    SetEnvironmentVariable
+)
 from launch.launch_description_sources import PythonLaunchDescriptionSource
 from launch_ros.actions import Node
 
@@ -29,7 +33,7 @@ def generate_launch_description():
 
     rsp = IncludeLaunchDescription(
         PythonLaunchDescriptionSource(
-            os.path.join(decs_share, 'launch', 'rsp.launch.py')
+            os.path.join(desc_share, 'launch', 'rsp.launch.py')
         ),
         launch_arguments={
             'use_sim_time': 'true'

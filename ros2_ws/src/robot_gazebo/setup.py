@@ -15,7 +15,7 @@ setup(
         (os.path.join('share', package_name, 'worlds'), glob('worlds/*.world')),
         (os.path.join('share', package_name, 'config'), glob('config/*.rviz')),
         (os.path.join('share', package_name, 'models', 'moving_obstacle'), glob('models/moving_obstacle/*')),
-        (os.path.join('share', package_name, 'models', 'gazebo_words'), glob('models/gazebo_worlds/*')),
+        (os.path.join('share', package_name, 'models', 'gazebo_worlds'), glob('models/gazebo_worlds/*')),
     ],
     install_requires=['setuptools'],
     zip_safe=True,

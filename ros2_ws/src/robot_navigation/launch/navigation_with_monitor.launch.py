@@ -282,7 +282,7 @@ def generate_launch_description():
         executable='collision_monitor',
         name='collision_monitor',
         output='screen',
-        parameters=[collision_params, {'use_sim_time': True}]
+        parameters=[collision_params, {'use_sim_time': use_sim_time}]
     )
 
     # Tu dong kich hoat Collision Monitor
@@ -292,7 +292,7 @@ def generate_launch_description():
         name='lifecycle_manager_collision_monitor',
         output='screen',
         parameters=[
-            {'use_sim_time': True},
+            {'use_sim_time': use_sim_time},
             {'autostart': True},
             {'node_names': ['collision_monitor']}
         ]
