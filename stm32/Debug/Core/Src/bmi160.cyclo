@@ -1,0 +1,4 @@
+../Core/Src/bmi160.c:13:9:BMI160_Init	2
+../Core/Src/bmi160.c:32:6:BMI160_Calibrate	3
+../Core/Src/bmi160.c:47:6:BMI160_Update	7
+../Core/Src/bmi160.c:70:15:BMI160_GetData	1

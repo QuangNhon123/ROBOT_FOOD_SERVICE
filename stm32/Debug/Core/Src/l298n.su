@@ -1,0 +1,2 @@
+../Core/Src/l298n.c:14:6:Motor_Init	16	static
+../Core/Src/l298n.c:31:6:Motor_SetSpeed	16	static

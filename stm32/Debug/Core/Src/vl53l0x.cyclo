@@ -1,0 +1,6 @@
+../Core/Src/vl53l0x.c:29:26:VL53L0X_WriteReg	1
+../Core/Src/vl53l0x.c:33:26:VL53L0X_ReadReg	1
+../Core/Src/vl53l0x.c:37:9:VL53L0X_Init	8
+../Core/Src/vl53l0x.c:97:6:VL53L0X_Update	10
+../Core/Src/vl53l0x.c:140:16:VL53L0X_GetData	1
+../Core/Src/vl53l0x.c:144:7:VL53L0X_GetDistanceCm	1

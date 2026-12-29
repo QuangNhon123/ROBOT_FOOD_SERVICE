@@ -1,0 +1,4 @@
+../Core/Src/bmi160.c:13:9:BMI160_Init	40	static
+../Core/Src/bmi160.c:32:6:BMI160_Calibrate	48	static
+../Core/Src/bmi160.c:47:6:BMI160_Update	64	static
+../Core/Src/bmi160.c:70:15:BMI160_GetData	16	static

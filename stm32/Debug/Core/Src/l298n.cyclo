@@ -1,0 +1,2 @@
+../Core/Src/l298n.c:14:6:Motor_Init	3
+../Core/Src/l298n.c:31:6:Motor_SetSpeed	9

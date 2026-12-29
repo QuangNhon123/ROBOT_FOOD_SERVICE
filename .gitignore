@@ -47,4 +47,4 @@ Thumbs.db
 *.temp
 *.bak
 *.swp
-*~
+*~stm32/Debug/
